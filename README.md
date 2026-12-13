@@ -1,16 +1,17 @@
-## Hi there 👋
+# ArConSe Industrial Corporation
 
-<!--
-**ArConSe/ArConSe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Construction, waterproofing, solar, water systems and sustainable products, based in Silang, Cavite, Philippines.
 
-Here are some ideas to get you started:
+## This repo: the company website
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A static site (HTML, CSS and JavaScript, no build step), published with GitHub Pages.
+
+| File or folder | What it is |
+|---|---|
+| `index.html`, `style.css`, `script.js` | The main page |
+| `thankyou.html` | Page shown after the contact form |
+| `solar-calculator/` | A simple public solar calculator page |
+| `assets/` | Photos and product images (keep each under about 500 KB) |
+
+The full internal Solar Calculator is a separate private repo. The map of all
+ArConSe repos is in the README of ArConSe/Arconse-brain.
